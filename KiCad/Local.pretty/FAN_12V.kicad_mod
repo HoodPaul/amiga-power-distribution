@@ -1,0 +1,99 @@
+(footprint "FAN_12V"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "63ce0559-6064-4070-9278-d3dd8ca52c3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FAN_12V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb1b449c-3712-484d-b298-71f9ea80dc5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3366016e-1fa4-4701-8194-bb63bcf35e6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5fc05222-39ca-4b24-a6d0-e9ed902d32a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.22 -4)
+		(end -2.22 4)
+		(stroke
+			(width 0.22)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c4a5b27-2300-4c5a-b167-fe63b20ecc88")
+	)
+	(fp_rect
+		(start -3.1 -4)
+		(end 3.1 4)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fed74747-d8ed-4e98-982b-8facad5c84f3")
+	)
+	(pad "1" thru_hole rect
+		(at 0 -2.54)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a0bac94b-8a91-4ab7-855a-f820144bc826")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6e011c5d-eed9-4ac2-826f-6c66cedc85d6")
+	)
+	(pad "3" thru_hole oval
+		(at 0 2.54)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2004f6f2-b2fc-45d2-861a-14e05c87df48")
+	)
+	(embedded_fonts no)
+)
