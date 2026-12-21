@@ -1,49 +1,24 @@
-# Amiga Power Distribution · v1.0
+# Amiga Power Distribution
 
-A 68 × 12 mm power distribution board for Amiga builds. Connect one protected floppy power lead to any of the five Berg headers. The other four headers supply drives and accessories, and the three-pin fan header supplies a fixed 12 V.
+One floppy power lead feeds four drives or accessories and a three-pin fan. Both boards have the same 68 x 12 mm outline, 62 mm mounting centres and five Berg headers carrying both +5 V and +12 V. **Choose the board by the voltage printed on your fan.**
 
-![Component side with the five Berg headers on the left and the fan on the right](docs/top.png)
-
-**[Download the v1.0 Gerbers and drill file](manufacturing/Amiga-Power-Distribution-v1.0-Gerbers.zip)** · [Schematic](docs/schematic.pdf) · [1:1 fit template](docs/fit-template.pdf) · [Parts list](docs/BOM.csv)
-
-## Assembly
-
-Print the template at actual size and check that the two mounting centres measure **62 mm**. Dry-fit the headers and check the keys against your cables before soldering.
-
-With the component side facing you and the fan header on the right, read each row of pins from top to bottom. The double line on each outline marks the key side. The rectangular pad identifies pin 1 on both faces.
-
-| Header | Pitch | Top to bottom | Pin 1 |
+| Fan supply | Version and assembly guide | Design | Order files |
 | --- | --- | --- | --- |
-| J1–J5 · 4-pin Berg | 2.50 mm | +5 V, GND, GND, +12 V | Top, +5 V |
-| J6 · 3-pin fan | 2.54 mm | NC (tach), +12 V, GND | Bottom, GND |
+| **5 V** | [v1.0b](5V-FAN/README.md) | [KiCad](5V-FAN/KiCad) / [Schematic](5V-FAN/docs/schematic.pdf) | [5 V Gerber ZIP](manufacturing/Amiga-Power-Distribution-v1.0b-5V-Fan-Gerbers.zip) |
+| **12 V** | [v1.0](12V-FAN/README.md) | [KiCad](12V-FAN/KiCad) / [Schematic](12V-FAN/docs/schematic.pdf) | [12 V Gerber ZIP](manufacturing/Amiga-Power-Distribution-v1.0-Gerbers.zip) |
 
-Both 3.2 mm mounting holes are plated and connected to ground. Metal fixings can bond the supply ground to the chassis. Allow clearance for solder joints under the board.
+The fan voltage is fixed by the copper track to J6 pin 2. Both versions have ground on pin 1 (rectangular pad) and leave pin 3 disconnected. There is no voltage selector. **Do not connect a 5 V fan to the 12 V board.**
 
-![Solder side showing the ground plane and the two isolated power tracks](docs/bottom.png)
+## 5 V fan / v1.0b
 
-## Before connecting drives
+![Black v1.0b board with the 5V marking beside the fan header](5V-FAN/docs/top.png)
 
-1. With power disconnected, check each rail for continuity between the Berg headers. Check for shorts between +5 V, +12 V and ground.
-2. Connect **one protected supply only**. With no devices attached, measure both rails at the outputs and confirm 12 V between fan pins 2 and 1.
-3. Switch off before connecting drives or the fan. Check the combined start-up current against the supply, cable and connector ratings.
+## 12 V fan / v1.0
 
-The board has no onboard fuse, voltage regulation or reverse-polarity protection. The fan speed signal is isolated. Physical fit and maximum combined load have yet to be bench-tested.
+![Black v1.0 board with the 12V marking beside the fan header](12V-FAN/docs/top.png)
 
-## Fabrication
+## Ordering and assembly
 
-Upload the manufacturing ZIP unchanged. Select the finish and colours separately when ordering.
+Upload the ZIP for your chosen fan voltage from [manufacturing](manufacturing). Each variant folder also contains the individual Gerbers, drill file, KiCad 10 project, parts list and a full-size fit template. Select black solder mask, white silkscreen and ENIG when ordering.
 
-| Setting | Specification |
-| --- | --- |
-| Construction | Two-layer FR-4 TG135, 1.6 mm, 1 oz copper |
-| Finish | Black solder mask on both sides, white top silkscreen, ENIG (1 µin gold) |
-| Profile | Single PCB, 68 × 12 mm, ±0.2 mm outline tolerance, deburred edges |
-| Drilling | 23 plated 1.10 mm connector holes and two plated 3.20 mm mounting holes |
-| Production options | Full flying-probe electrical test, remove manufacturer order mark |
-
-## Editing the design
-
-Open [FDD.kicad_pro](KiCad/FDD.kicad_pro) in KiCad 10. Keep the local symbol library, footprint folder and both library tables together in the KiCad directory.
-
-The underside carries both 1.50 mm power tracks and a ground plane with 0.60 mm clearance. The ground pads use thermal relief for hand soldering. Refill the ground plane before running the design checks and plotting new Gerbers.
-
+Use one protected supply only. Before attaching any devices, check the marking next to the fan header and measure the voltage between J6 pin 2 and ground. The layouts have passed KiCad checks. Physical fit and load capacity remain untested.

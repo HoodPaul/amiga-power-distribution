@@ -1,0 +1,107 @@
+(footprint "FDD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9480d189-b499-4a71-99df-ca60c0825031")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FDD"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "09e7986e-c080-44d7-a6ad-940974478d30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d799fdaf-205d-4903-9b62-93a4e1e45ed3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "848469c8-edc0-47cd-9413-7b52cf1ac2dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2.22 -5.3)
+		(end 2.22 5.3)
+		(stroke
+			(width 0.22)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e8390a01-6706-4490-a0c7-8d188df9f386")
+	)
+	(fp_rect
+		(start -3.1 -5.3)
+		(end 3.1 5.3)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "28a1e346-fdce-4388-a990-8540ae93025c")
+	)
+	(pad "1" thru_hole rect
+		(at 0 -3.75)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "03662550-27c9-4001-ac99-52565b4d9b6c")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -1.25)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3de2c7a9-93e6-454e-ac96-2119b0610ffb")
+	)
+	(pad "3" thru_hole oval
+		(at 0 1.25)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e5fbf5e-4e10-4ce1-b885-1ddf25521b45")
+	)
+	(pad "4" thru_hole oval
+		(at 0 3.75)
+		(size 2.9 1.75)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2dd8c03f-15ea-4264-bfe1-56da94c2edc2")
+	)
+	(embedded_fonts no)
+)
