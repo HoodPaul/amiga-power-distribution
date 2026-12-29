@@ -18,13 +18,19 @@ One floppy power lead feeds four drives or accessories and a three-pin fan. Both
 
 The fan voltage is fixed by the copper track to J6 pin 2. Both versions have ground on pin 1 (rectangular pad) and leave pin 3 disconnected. There is no voltage selector. **Do not connect a 5 V fan to the 12 V board.**
 
+The KiCad renders show both bare boards with black solder mask, white silkscreen and gold pads. The fan voltage is printed beside the three-pin header.
+
 ## 5 V fan / v1.0b
 
-![Black v1.0b board with the 5V marking beside the fan header](5V-FAN/docs/top.png)
+![Black v1.0b board with the 5V marking beside the fan header](5V-FAN/docs/kicad-front.png)
+
+[Rear view](5V-FAN/docs/kicad-rear.png) · [Front layout drawing](5V-FAN/docs/top.png) · [Rear layout drawing](5V-FAN/docs/bottom.png)
 
 ## 12 V fan / v1.0
 
-![Black v1.0 board with the 12V marking beside the fan header](12V-FAN/docs/top.png)
+![Black v1.0 board with the 12V marking beside the fan header](12V-FAN/docs/kicad-front.png)
+
+[Rear view](12V-FAN/docs/kicad-rear.png) · [Front layout drawing](12V-FAN/docs/top.png) · [Rear layout drawing](12V-FAN/docs/bottom.png)
 
 ## Ordering and assembly
 
