@@ -1,6 +1,6 @@
 # Amiga Power Distribution
 
-One floppy power lead feeds four drives or accessories and a three-pin fan. Both boards have the same 68 x 12 mm outline, 62 mm mounting centres and five Berg headers carrying both +5 V and +12 V. **Choose the board by the voltage printed on your fan.**
+One floppy power lead feeds four drives or accessories and a three-pin fan. Both boards have the same 68 × 12 mm outline, 62 mm mounting centres and five Berg headers carrying both +5 V and +12 V. **Choose the board by the voltage printed on your fan.**
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -8,6 +8,8 @@ One floppy power lead feeds four drives or accessories and a three-pin fan. Both
 > Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
+## Choose the fan voltage
 
 | Fan supply | Version and assembly guide | Design | Order files |
 | --- | --- | --- | --- |
@@ -37,3 +39,11 @@ You may make either board or have it made for **personal and non-commercial use 
 ## Attribution
 
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and manufactured boards. See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [Amiga 2000 EATX power board mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) · Fit the board across the fan mounting holes in a Fractal Design Focus G case.
+- [Amiga 4000 power board mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) · Attach the board to the side of an optical drive.
+- [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Connect additional IDE drives that need separate power.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
