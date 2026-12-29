@@ -2,6 +2,13 @@
 
 One floppy power lead feeds four drives or accessories and a three-pin fan. Both boards have the same 68 x 12 mm outline, 62 mm mounting centres and five Berg headers carrying both +5 V and +12 V. **Choose the board by the voltage printed on your fan.**
 
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
 | Fan supply | Version and assembly guide | Design | Order files |
 | --- | --- | --- | --- |
 | **5 V** | [v1.0b](5V-FAN/README.md) | [KiCad](5V-FAN/KiCad) / [Schematic](5V-FAN/docs/schematic.pdf) | [5 V Gerber ZIP](manufacturing/Amiga-Power-Distribution-v1.0b-5V-Fan-Gerbers.zip) |
@@ -22,3 +29,11 @@ The fan voltage is fixed by the copper track to J6 pin 2. Both versions have gro
 Upload the ZIP for your chosen fan voltage from [manufacturing](manufacturing). Each variant folder also contains the individual Gerbers, drill file, KiCad 10 project, parts list and a full-size fit template. Select black solder mask, white silkscreen and ENIG when ordering.
 
 Use one protected supply only. Before attaching any devices, check the marking next to the fan header and measure the voltage between J6 pin 2 and ground. The layouts have passed KiCad checks. Physical fit and load capacity remain untested.
+
+## Reproduction
+
+You may make either board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
+## Attribution
+
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and manufactured boards. See [attribution and supplied artwork](NOTICE.md).
