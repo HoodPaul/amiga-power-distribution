@@ -44,6 +44,8 @@ You may make either board or have it made for **personal and non-commercial use 
 
 ## Attribution
 
+Our design is based on the fan and floppy drive power board supplied by [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay.
+
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and manufactured boards. See [attribution and supplied artwork](NOTICE.md).
 
 ## Related projects
